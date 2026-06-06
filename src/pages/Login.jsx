@@ -1,31 +1,30 @@
 import React from "react";
-import {useNavigate} from 'react-router-dom'
+import { useNavigate } from "react-router-dom";
 import LoginInputField from "../components/LoginInputField";
 import Button from "../components/Button";
 const Login = () => {
   const navigate = useNavigate();
 
   const handleSubmit = (e) => {
-  e.preventDefault();
-  navigate('/profile')
-};
+    e.preventDefault();
+    navigate("/profile");
+  };
   return (
     <div className="">
-      <div className="w-full p-[23px]">
-        <h2 className="text-[32px] font-medium mb-1 text-gray-900 w-72 pt-[21px] pb-2 leading-[42px]">
+      <div className="p-6">
+        <h2 className="pt-6 text-[28px] font-medium mb-3 w-[260px] leading-[42px] ">
           Signin to your PopX account
         </h2>
-        <p className="text-gray-500 text-[21px] leading-[30px] font-normal mb-9 w-72 tracking-[-0.005em]">
+        <p className="text-gray-500 text-lg leading-7 mb-9 w-[280px]">
+          {" "}
           Lorem ipsum dolor sit amet, consectetur adipiscing elit,
         </p>
 
         <form onSubmit={handleSubmit}>
           <div className="flex flex-col gap-6">
-            
-            <LoginInputField type={"email"} label={"Email Address"}/> 
+            <LoginInputField type={"email"} label={"Email Address"} />
 
-            <LoginInputField type={"password"} label={"Password"}/> 
-
+            <LoginInputField type={"password"} label={"Password"} />
           </div>
 
           <button

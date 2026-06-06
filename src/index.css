@@ -10,3 +10,14 @@ body {
   background-color:#f8f8f8;
   font-family: 'Rubik', sans-serif;
 }
+
+.custom-dashed-line {
+  height: 1px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #d9d9d9 1px,
+    #d9d9d9 5px,
+    transparent 10px,
+    transparent 10px
+  );
+}

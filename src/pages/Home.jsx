@@ -2,8 +2,8 @@ import React from "react";
 import Button from "../components/Button";
 const Home = () => {
   return (
-    <div className="">
-      <div className=" pt-[620px] p-6 pb-12">
+    <div className="min-h-screen flex flex-col justify-end">
+      <div className=" p-6 pb-12">
         <h2 className="text-[32px] font-medium mb-1 text-gray-900">
           Welcome to PopX
         </h2>
